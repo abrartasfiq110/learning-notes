@@ -11,6 +11,13 @@ This repository is my notebook. Each week I write down what I learned, in simple
 - 🐙 GitHub and coding basics — starting from zero
 - 🌱 Sustainable roads — life-cycle assessment of low-volume rural roads
 
+## 30-day challenge (19 Dec 2026 – 17 Jan 2027)
+
+I am doing **100 genuine GitHub contributions in 30 days** — real work only, no empty commits.
+
+- 📈 Progress: [progress.md](progress.md)
+- 📝 Daily notes: [daily/](daily/2026-12-19.md)
+
 ## Weekly notes
 
 | Week | Topic | Notes |
