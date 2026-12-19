@@ -6,10 +6,10 @@ This repository is my notebook. Each week I write down what I learned, in simple
 
 ## What I'm learning
 
-- 🤖 AI for engineers: practical tools, not hype
-- 🔬 Research skills: reading papers, comparing evidence, writing clearly
-- 🐙 GitHub and coding basics: starting from zero
-- 🌱 Sustainable roads: life-cycle assessment of low-volume rural roads
+- AI for engineers: practical tools, not hype
+- Research skills: reading papers, comparing evidence, writing clearly
+- GitHub and coding basics: starting from zero
+-  Sustainable roads: life-cycle assessment of low-volume rural roads
 
 ## 30-day challenge (19 Dec 2026 to 17 Jan 2027)
 
